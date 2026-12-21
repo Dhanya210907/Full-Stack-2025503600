@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple student record manager built with JavaScript.">
+  <title>Student Record Explorer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">JavaScript Experiment Lab</p>
+        <h1>Student Record Explorer</h1>
+        <p class="intro">
+          Add student marks, search records, and move your data with JSON files.
+        </p>
+      </div>
+      <span class="header-badge">Student records</span>
+    </header>
+
+    <section class="stats-grid" aria-label="Student statistics">
+      <article class="stat-card">
+        <p class="stat-label">Total students</p>
+        <p class="stat-value" id="total-count">0</p>
+      </article>
+      <article class="stat-card">
+        <p class="stat-label">Average mark</p>
+        <p class="stat-value" id="average-mark">—</p>
+      </article>
+      <article class="stat-card">
+        <p class="stat-label">Highest mark</p>
+        <p class="stat-value stat-value-small" id="highest-mark">—</p>
+      </article>
+    </section>
+
+    <section class="panel form-panel" aria-labelledby="add-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Record details</p>
+          <h2 id="add-heading">Add a student</h2>
+        </div>
+      </div>
+
+      <form id="student-form" class="student-form">
+        <div class="field">
+          <label for="student-name">Student name</label>
+          <input
+            id="student-name"
+            name="name"
+            type="text"
+            placeholder="For example, Asha Kumar"
+            maxlength="80"
+            required
+          >
+        </div>
+
+        <div class="field">
+          <label for="student-subject">Subject</label>
+          <input
+            id="student-subject"
+            name="subject"
+            type="text"
+            placeholder="For example, Computer Science"
+            maxlength="80"
+            required
+          >
+        </div>
+
+        <div class="field mark-field">
+          <label for="student-mark">Mark</label>
+          <input
+            id="student-mark"
+            name="mark"
+            type="number"
+            min="0"
+            max="100"
+            step="any"
+            placeholder="0–100"
+            required
+          >
+        </div>
+
+        <button class="button primary add-button" type="submit">
+          Add student
+        </button>
+      </form>
+    </section>
+
+    <section class="panel records-panel" aria-labelledby="records-heading">
+      <div class="records-heading-row">
+        <div>
+          <p class="eyebrow">Your class list</p>
+          <h2 id="records-heading">Student records</h2>
+          <p class="record-summary" id="record-summary"></p>
+        </div>
+
+        <div class="toolbar">
+          <div class="file-control">
+            <label class="button secondary" for="import-file">Import JSON</label>
+            <input
+              class="visually-hidden"
+              id="import-file"
+              type="file"
+              accept=".json,application/json"
+            >
+          </div>
+
+          <button class="button secondary" id="export-button" type="button">
+            Export JSON
+          </button>
+
+          <button class="button quiet" id="reset-button" type="button">
+            Reset samples
+          </button>
+        </div>
+      </div>
+
+      <div class="search-row">
+        <label class="search-label" for="search-input">Search records</label>
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Search by name or subject"
+          autocomplete="off"
+        >
+      </div>
+
+      <p class="status-message" id="status-message" role="status" aria-live="polite"></p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Student</th>
+              <th scope="col">Subject</th>
+              <th scope="col">Mark</th>
+              <th scope="col">Grade</th>
+              <th scope="col"><span class="visually-hidden">Actions</span></th>
+            </tr>
+          </thead>
+          <tbody id="students-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <p>Student Record Explorer · Built with HTML, CSS, and JavaScript</p>
+    </footer>
+  </main>
+</body>
+</html>
