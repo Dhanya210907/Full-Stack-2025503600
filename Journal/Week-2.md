@@ -108,17 +108,6 @@ The import feature reads a JSON file selected by the user, parses its contents, 
 
 No installation is required.
 
-## 9. Publish Using GitHub Pages
-
-1. Create a GitHub repository named `javascript-experiment-lab`.
-2. Add all four project files to the repository’s top-level folder.
-3. Open the repository’s **Settings**, then select **Pages**.
-4. Under the build and deployment settings, choose **Deploy from a branch**.
-5. Select the `main` branch and the `/(root)` folder.
-6. Save and wait for GitHub Pages to deploy the site.
-
-**Project URL:** `https://YOUR-USERNAME.github.io/javascript-experiment-lab/`
-
-## 10. Expected Result
+## 9. Expected Result
 
 A working browser application that displays student records and supports adding, searching, deleting, and viewing summary statistics. It also supports exporting records to JSON and importing valid JSON records.
