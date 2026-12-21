@@ -1,6 +1,6 @@
 # JavaScript Experiment Lab
 
-**Project:** Student Record Explorer
+**Activity:** Student Record Explorer
 
 Can be found in Lab/Lab 2
 
