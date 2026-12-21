@@ -2,7 +2,7 @@
 
 **Project:** Student Record Explorer
 
-Can be found in Lab/Lab 3/javascript-experiment-lab
+Can be found in Lab/Lab 2
 
 ---
 
@@ -36,7 +36,7 @@ Users can export records to a JSON file and import a previously exported JSON fi
 ## 5. Project Structure
 
 ```text
-javascript-experiment-lab/
+Lab-2/
 ├── index.html
 ├── style.css
 ├── script.js
