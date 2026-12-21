@@ -1,8 +1,8 @@
 # JavaScript Experiment Lab
 
-## Practical Record / Project Documentation
-
 **Project:** Student Record Explorer
+
+Can be found in Lab/Lab 3/javascript-experiment-lab
 
 ---
 
